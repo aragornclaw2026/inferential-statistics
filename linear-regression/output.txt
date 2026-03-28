@@ -1,0 +1,17 @@
+Simple Linear Regression in C
+================================
+Dataset: Study Hours vs Exam Scores
+Observations: 25
+
+Regression equation:
+score = 2.4837 + 9.7758 * hours
+
+Model quality:
+R^2 = 0.9529
+
+Sample predictions:
+For 2.0 study hours -> predicted score = 22.04
+For 4.0 study hours -> predicted score = 41.59
+For 6.0 study hours -> predicted score = 61.14
+For 8.0 study hours -> predicted score = 80.69
+For 10.0 study hours -> predicted score = 100.24
